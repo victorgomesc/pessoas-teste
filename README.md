@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Front-End - Pessoas API
 
-## Getting Started
+Frontend desenvolvido em **React** com **Next.js**, consumindo a API de Pessoas.  
+Implementa autenticação, formulários validados e estilização moderna com Tailwind.
 
-First, run the development server:
+## 🚀 Tecnologias Utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **React 18** + **Next.js 14**
+- **Axios** → requisições HTTP para a API
+- **React Hook Form** → gerenciamento de formulários
+- **Zod** → validação de dados
+- **Tailwind CSS** → estilização moderna e responsiva
+- **Lucide Icons** → ícones leves
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📐 Organização do Projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **`app/`** → páginas e rotas  
+- **`components/`** → componentes reutilizáveis (ex.: formulários, tabelas, cards)  
+- **`schemas/`** → validações com Zod  
+- **`services/`** → configuração do Axios  
+- **`styles/`** → setup do Tailwind  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔑 Funcionalidades
 
-## Learn More
+- **Autenticação com JWT** (login e registro)  
+- **CRUD de Pessoas** (listar, buscar, criar, editar e excluir)  
+- **Formulários com validação** (React Hook Form + Zod)  
+- **UI moderna** (Tailwind CSS + Next.js App Router)  
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Como Rodar
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clonar repositório
+   ```bash
+   git clone https://github.com/seu-usuario/pessoas-frontend.git
+   cd pessoas-frontend
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Instalar dependências
+   ```bash
+   npm install
+   ```
 
-## Deploy on Vercel
+3. Rodar em dev
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. Acessar em  
+   👉 <http://localhost:3000>
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔗 Integração com a API
+
+As chamadas são feitas para:  
+👉 <a href="https://pessoasapi-victor.azurewebsites.net/swagger" target="_blank">https://pessoasapi-victor.azurewebsites.net/swagger</a>
+
+## 📜 Scripts
+
+- `npm run dev` → desenvolvimento  
+- `npm run build` → build produção  
+- `npm start` → rodar produção  
+- `npm run lint` → lint do código  
+
+---
